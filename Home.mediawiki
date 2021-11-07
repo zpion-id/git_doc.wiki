@@ -14,6 +14,6 @@ local repository --> workspace : <code>git checkout HEAD</code>
 
 index --> workspace : <code>git checkout file</code>
 
-workspace --- index git diff
+workspace --- index : <code>git diff</code>
 
-workspace --- local repository git diff HEAD
+workspace --- local repository : <code>git diff HEAD</code>
