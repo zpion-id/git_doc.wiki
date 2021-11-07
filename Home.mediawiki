@@ -2,7 +2,7 @@ Dokumentasi git
 
 [[workspace]] --> [[index]] : <code>git add namafile</code>
 
-index --> local <code>repository : git commit -a "pesan"</code>
+index --> local repository : ,code>git commit -a "pesan"</code>
 
 local repository --> remote repository : <code>git push url</code>
 
