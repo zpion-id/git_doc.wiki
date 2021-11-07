@@ -1,11 +1,19 @@
 Dokumentasi git
 
--- workspace : index git add namafile
--- index : local repository git commit -a "pesan"
--- local repository : remote repository git push url
--- remote repository : local repository git fetch url
--- remote repository : workspace git pull url atau git rebase
--- local repository : workspace git checkout HEAD
--- index : workspace git checkout file
--- workspace --- index git diff
--- workspace --- local repository git diff HEAD
+[[workspace]] --> [[index]] : <code>git add namafile</code>
+
+index --> local <code>repository : git commit -a "pesan"</code>
+
+local repository --> remote repository : <code>git push url</code>
+
+remote repository --> local repository : <code>git fetch url</code>
+
+remote repository --> workspace : <code>git pull url atau git rebase</code>
+
+local repository --> workspace : <code>git checkout HEAD</code>
+
+index --> workspace : <code>git checkout file</code>
+
+workspace --- index git diff
+
+workspace --- local repository git diff HEAD
