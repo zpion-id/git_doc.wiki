@@ -4,7 +4,7 @@ Dokumentasi git
 
 index --> local repository : <code>git commit -a "pesan"</code>
 
-local repository --> remote repository : <code>git push url</code>
+[[local repository]] --> [[remote repository]] : <code>git push url</code>
 
 remote repository --> local repository : <code>git fetch url</code>
 
